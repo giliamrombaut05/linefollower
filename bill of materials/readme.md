@@ -18,5 +18,6 @@
 |         13|  Wielen |    Wielen        |     Nieuw      |     €1,25         |    2  |     €2,5    |
 |         14| Ball caster |    Ball caster wiel        |     Nieuw      |     €1,25         |  1    |   €1,25      |
 |        15|  Keramische condensator 100 nF  |  Ontkoppeling op ESP32 (3V3) en DRV8833 (VCC)  |  Nieuw (uit set)  |  nvt  |   2   |  nvt  |
+|        16|  Lader voor 18650 Li-ion cellen  |  Opladen van de batterijen buiten de robot  |  Nieuw (model nog te kiezen)  |  nog in te vullen  |   1   |  nog in te vullen  |
 
-**Totaal (rijen 1 t/m 14): €49,90.** De condensatoren komen uit een bestaande set en zijn niet in het totaal opgenomen.
+**Totaal (rijen 1 t/m 14): €49,90.** De condensatoren komen uit een bestaande set en de prijs van de lader (rij 16) is nog in te vullen; beide zijn niet in het totaal opgenomen.
