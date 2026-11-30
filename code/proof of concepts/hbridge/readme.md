@@ -19,3 +19,8 @@ Door PWM-signalen op de ingangen aan te bieden kan zowel de snelheid als de draa
 | GND | GND | massa |
 
 Test: `codeH-brug.ino` laat beide motoren draaien. Het volledige schema staat in de PDF in deze map.
+
+## aandachtspunten
+
+* **GPIO3 is een strapping-pin** van de ESP32-S3: het niveau tijdens het opstarten bepaalt het gedrag van de chip (JTAG-bron). Houd de aansturing van IN4 daarom zonder extra weerstanden of verbindingen die de pin bij het opstarten hoog of laag trekken. De motoren staan bij het opstarten uit.
+* **Motorspanning:** de N20-motoren zijn gemaakt voor 5 - 6 V, terwijl twee 18650-cellen in serie tot 8,4 V geven en de DRV8833 daar direct op werkt. Beperk daarom de PWM: bij `analogWrite(pin, 180)` van 255 staat gemiddeld ongeveer 6 V op de motor. Ga in de testcode niet hoger.
