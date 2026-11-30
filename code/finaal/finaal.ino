@@ -13,7 +13,7 @@
     sensoren S1..S8 = GPIO1, 2, 5, 6, 7, 8, 9, 10  (allemaal ADC1, werkt ook met wifi aan)
     motor M1 (links)  : IN1 = GPIO13, IN2 = GPIO12
     motor M2 (rechts) : IN3 = GPIO4,  IN4 = GPIO3
-    EEPROM            : SDA = GPIO43 (TX), SCL = GPIO44 (RX), adres 0x50
+    EEPROM            : SDA = GPIO44 (RX), SCL = GPIO43 (TX), adres 0x50
     start/stop knop   : GPIO11 (naar GND, INPUT_PULLUP)
 
   Seriele commando's (115200 baud, eindigen met Enter):
@@ -42,8 +42,8 @@
 // ============================
 // Pinnen en constanten
 // ============================
-const uint8_t PIN_SDA  = 43;   // TX
-const uint8_t PIN_SCL  = 44;   // RX
+const uint8_t PIN_SDA  = 44;   // RX
+const uint8_t PIN_SCL  = 43;   // TX
 const uint8_t PIN_KNOP = 11;
 const uint8_t PIN_SENSOR[8] = {1, 2, 5, 6, 7, 8, 9, 10};   // S1 .. S8
 const uint8_t PIN_IN1 = 13;    // motor M1 (links)
