@@ -68,8 +68,8 @@ Volg bij het verbinden het [elektrisch schema](../technische%20tekeningen/elektr
 18. Verbind de EEPROM (24C256):
     * VCC naar 3V3
     * GND, WP, A0, A1 en A2 naar GND
-    * SDA naar GPIO43 (TX)
-    * SCL naar GPIO44 (RX)
+    * SDA naar GPIO44 (RX)
+    * SCL naar GPIO43 (TX)
 19. Verbind de start/stop-knop tussen GPIO11 en GND.
 20. Verbind de power-led: 3V3, dan een weerstand van 220 Ω, dan de led, dan GND.
 21. Controleer alle verbindingen met het elektrisch schema.
