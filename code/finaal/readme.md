@@ -15,7 +15,7 @@
 | sensoren S1 … S8 | GPIO1, 2, 5, 6, 7, 8, 9, 10 |
 | motor M1 (links): IN1, IN2 | GPIO13, GPIO12 |
 | motor M2 (rechts): IN3, IN4 | GPIO4, GPIO3 |
-| EEPROM SDA, SCL | GPIO43 (TX), GPIO44 (RX) |
+| EEPROM SDA, SCL | GPIO44 (RX), GPIO43 (TX) |
 | start/stop-knop | GPIO11 |
 
 Instellingen Arduino IDE: **ESP32S3 Dev Module**, **USB CDC On Boot: Enabled**.
