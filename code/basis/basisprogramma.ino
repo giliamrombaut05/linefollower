@@ -11,7 +11,7 @@
     - draadloze communicatie (eigen wifi-netwerk + webpagina)
 
   Pinnen (conform schema):
-    SDA  = GPIO43 (TX)   SCL = GPIO44 (RX)     (EEPROM, adres 0x50: A0..A2 aan GND)
+    SDA = GPIO44 (RX)   SCL = GPIO43 (TX)     (EEPROM, adres 0x50: A0..A2 aan GND)
     KNOP = GPIO11    (tussen GPIO11 en GND, INPUT_PULLUP, dalende flank)
 
   Seriele commando's (115200 baud, eindigen met Enter):
@@ -43,8 +43,8 @@
 // ============================
 // Pinnen en constanten
 // ============================
-const uint8_t  PIN_SDA  = 43;   // TX
-const uint8_t  PIN_SCL  = 44;   // RX
+const uint8_t  PIN_SDA  = 44;   // RX
+const uint8_t  PIN_SCL  = 43;   // TX
 const uint8_t  PIN_KNOP = 11;
 const int      PIN_LED  = -1;      // zet op een vrije GPIO voor een knipperende test-led (-1 = geen)
 
