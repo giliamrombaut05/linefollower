@@ -24,8 +24,8 @@ De schakeling komt overeen met het elektrisch schema van de linefollower (zie [t
 
 | functie | ESP32-S3 | opmerking |
 |---|---|---|
-| EEPROM SDA | GPIO43 (TX) | I²C data |
-| EEPROM SCL | GPIO44 (RX) | I²C klok |
+| EEPROM SDA | GPIO44 (RX) | I²C data |
+| EEPROM SCL | GPIO43 (TX) | I²C klok |
 | EEPROM WP, A0, A1, A2 | GND | legt het I²C-adres vast op 0x50 |
 | EEPROM VCC / GND | 3V3 / GND | |
 | drukknop | GPIO11 en GND | interne pull-up, interrupt op dalende flank |
