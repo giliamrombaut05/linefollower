@@ -67,7 +67,9 @@ Volg bij het verbinden het [elektrisch schema](../technische%20tekeningen/elektr
 
 18. Verbind de EEPROM (24C256):
     * VCC naar 3V3
-    * GND, WP, A0, A1 en A2 naar GND
+    * GND naar GND
+    * A0, A1 en A2 (adrespinnen) alle drie naar GND: het I2C-adres wordt dan 0x50
+    * WP (schrijfbeveiliging) naar GND, zodat de EEPROM beschreven kan worden
     * SDA naar GPIO44 (RX)
     * SCL naar GPIO43 (TX)
 19. Verbind de start/stop-knop tussen GPIO11 en GND.
