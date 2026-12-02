@@ -31,7 +31,7 @@ Alle sensoren zitten op ADC1 (GPIO1–10). ADC2 (GPIO11–20) wordt gedeeld met 
 De sensor is een kloon van de QTR-8A (rode print "8 sensor lines follow", pinnen VCC, D8…D1, IR, GND), zonder 3.3V BYPASS. Gemeten weerstand tussen VCC en een uitgang: 10 kΩ.
 
 ### code
-[Sensoren_Uitlezen_POC (zip met de .ino)](Sensoren_Uitlezen_POC-20261120T100534Z-1-001.zip)
+[Sensoren_Uitlezen_POC.ino](Sensoren_Uitlezen_POC.ino) (ook als [zip](Sensoren_Uitlezen_POC-20261120T100534Z-1-001.zip))
 
 De 8 sensoren worden om de 200 ms uitgelezen met `analogRead` (12-bit ADC van de ESP32-S3, bereik 0 - 4095, demping 11 dB = grootste meetbereik). De ruwe waarde per sensor gaat naar de seriële monitor (115200 baud). Per sensor wordt ook de minimum- en maximumwaarde bijgehouden.
 
